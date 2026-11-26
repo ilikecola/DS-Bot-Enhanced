@@ -1,0 +1,17 @@
+node_modules/
+*.tgz
+
+/deepseek-harness/
+.dsh-test*/
+.dsh-home/
+/shots/
+.playwright-mcp/
+
+.scan-extra
+/browser-plugins/bench/out/
+/docker/data/
+/docker/workspace/
+/docker/.env
+/.env
+/docker-compose.override.yml
+__pycache__/

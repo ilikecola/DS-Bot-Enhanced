@@ -1,0 +1,7 @@
+# The client, office and link bundles are compared byte for byte with a fresh build (npm test and
+# build-client.mjs / build-link.mjs --check). Checked out with CRLF on Windows they always read as stale.
+# Third-party CSS embedded in the generated client can retain line-end spaces.
+client.js text eol=lf whitespace=-trailing-space
+office.js text eol=lf
+link.js text eol=lf
+*.sh text eol=lf
